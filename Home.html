@@ -20,30 +20,18 @@
     <div class="container secondary-layout">
         <div>
             <p class="secondary-text">Monthly Budgets</p>
-            <h2>$200 over across al budgets with 5 days to go</h2>
+            <h2 id="summary"></h2>
             <p><u>View all budgets</u></p>
         </div>
         <div id="budgetWidget">
-            <div>
-                <div class="heading">
-                    <span> Eating out & takeaway</span>
-                    <span><b>$50 left</b></span>
-                </div>
-                <div class="budget-box">
-                    <div class="colour-box"></div>
-                </div>
-                <span class="tertiary-text">$100 limit</span>
-            </div>
         </div>
         
-        <hr>
-        <br>
         <div id="myDIV" class="header">
-        <h2>My To Do List</h2>
-        <input type="text" id="myInput" placeholder="Title...">
+        <input type="text" id="title" placeholder="Title">
+        <input type="text" id="limit" placeholder="Limit">
+        <input type="text" id="amountSpent" placeholder="Amount spent">
         <button onclick="newElement()">Add</button>
         </div>
-        <button onclick="move()">Click Me</button>
     </div>
 </body>
 </html>

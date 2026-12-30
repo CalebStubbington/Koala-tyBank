@@ -1,74 +1,79 @@
-// Visual budget bars
-var i = 0;
+var totalLeft = 0; // left (+) or over (-) across all budgets
 
-function move() {
-    if (i == 0) {
-        i = 1;
-        var bar = document.querySelector(".colour-box");
-        var width = 1;
-        var id = setInterval(frame, 10);
-        function frame() {
-            if(width >= 100) {
-                clearInterval(id);
-                i = 0;
-            } else {
-                width++;
-                bar.style.width = width + "%"
-            }
-        }
-    }
+function updateSummary() {
+    var today = new Date();
+    var lastDay = new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate();
+    var days = lastDay - today.getDate();
+
+    document.getElementById("summary").textContent =
+        "$" + Math.abs(totalLeft).toFixed(2) +
+        (totalLeft < 0 ? " over" : " left") +
+        " across all budgets with " + days + (days === 1 ? " day" : " days") + " to go";
 }
 
-// Create a new budget item when clicking Add
 function newElement() {
-    var div = document.createElement("div");
-    var div1 = document.createElement("div");
-    var div2 = document.createElement("div");
-    var div3 = document.createElement("div");
-    var inputValue = document.getElementById("myInput").value;
-    var hr = document.createElement("hr");
-    div.appendChild(hr);
-    if (inputValue === '') {
-        alert("You must write something!");
-    } else {
-        document.getElementById("budgetWidget").appendChild(div);
+    var title = document.getElementById("title").value.trim();
+    var limitValue = Number(document.getElementById("limit").value);
+    var amountSpent = Number(document.getElementById("amountSpent").value);
+
+    // Validate before building anything
+    if (title === "" || !(limitValue > 0) || !(amountSpent >= 0)) {
+        alert("Enter a title, a limit above 0 and the amount spent.");
+        return;
     }
-    document.getElementById("myInput").value = "";
 
-    var category = document.createElement("SPAN");
-    var categoryTxt = document.createTextNode(inputValue);
+    var amountLeft = limitValue - amountSpent;
 
-    var left = document.createElement("SPAN");
-    var leftTxt = document.createTextNode("$50 left");
+    var div = document.createElement("div");
+    div.appendChild(document.createElement("hr"));
+
+    // Heading: category name and amount left
+    var heading = document.createElement("div");
+    heading.className = "heading";
+
+    var category = document.createElement("span");
+    category.textContent = title;
 
     var bold = document.createElement("b");
+    var left = document.createElement("span");
+    left.textContent = amountLeft >= 0
+        ? "$" + amountLeft.toFixed(2) + " left"
+        : "$" + Math.abs(amountLeft).toFixed(2) + " over";
+    bold.appendChild(left);
 
-    var limit = document.createElement("SPAN")
-    var limitTxt = document.createTextNode("$100 limit");
+    heading.appendChild(category);
+    heading.appendChild(bold);
 
-    category.className = "";
-    category.appendChild(categoryTxt)
+    // Progress bar
+    var budgetBox = document.createElement("div");
+    budgetBox.className = "budget-box";
 
-    left.className = "";
-    left.appendChild(leftTxt)
+    var colourBox = document.createElement("div");
+    colourBox.className = "colour-box";
+    var within = Math.min(amountSpent, limitValue);
+    var total = Math.max(amountSpent, limitValue);
+    colourBox.style.width = (within / total * 100) + "%";
 
+    if (amountSpent > limitValue) {
+        budgetBox.style.backgroundImage = repea
+    }
+    budgetBox.appendChild(colourBox);
+
+    // Limit label
+    var limit = document.createElement("span");
     limit.className = "tertiary-text";
-    limit.appendChild(limitTxt);
+    limit.textContent = "$" + limitValue.toFixed(2) + " limit";
 
-    div1.className = "heading";
-    div1.appendChild(category)
-    bold.appendChild(left)
-    div1.appendChild(bold)
-    
-
-    div3.className = "colour-box";
-    div2.className = "budget-box";
-    div2.appendChild(div3)
-
-    div.appendChild(div1);
-    div.appendChild(div2)
+    div.appendChild(heading);
+    div.appendChild(budgetBox);
     div.appendChild(limit);
+    document.getElementById("budgetWidget").appendChild(div);
 
-    div.className = "";
-    
+    totalLeft += amountLeft;
+    updateSummary();
+
+    // Clear the inputs
+    document.getElementById("title").value = "";
+    document.getElementById("limit").value = "";
+    document.getElementById("amountSpent").value = "";
 }
