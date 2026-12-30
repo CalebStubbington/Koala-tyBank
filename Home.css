@@ -1,0 +1,18 @@
+.primary-bg {
+  background-color: #0066CC;
+}
+
+.default-layout {
+    --bs-rounded-size: 0.75rem;
+    border-radius: var(--bs-rounded-size);
+    background-color: #0066CC;
+    padding: 1rem;
+}
+
+.secondary-layout {
+    --bs-rounded-size: 0.75rem;
+    border-radius: var(--bs-rounded-size);
+    background-color: #CCE5FF;
+    padding: 1rem;
+}
+
