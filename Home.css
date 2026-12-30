@@ -1,3 +1,5 @@
+* {box-sizing:border-box}
+
 .primary-bg {
   background-color: #0066CC;
 }
@@ -24,14 +26,27 @@
     padding: 1rem;
 }
 
-.colour-box {
+.budget-box {
     width: 100%;
+    Height: 15px;
+    background-color: #ddd; /* Grey background */
+    border: 2px solid #000;  /* Optional border */
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+}
+
+.colour-box {
+    width: 50%;
     height: 15px;
     background-color: #0066CC; /* Hex, RGB, or color name */
     border: 2px solid #000;  /* Optional border */
     border-top: none;
     border-bottom: none;
+    border-right: none;
     margin-top: 0.5rem;
     margin-bottom: 0.5rem;
   }
+
+
 
