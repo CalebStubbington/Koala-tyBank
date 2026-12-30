@@ -12,14 +12,25 @@
     color: #494949;
 }
 
+.white-text {
+    color: #ffffff;
+}
+
+.bg-blue-to-white {
+    background: linear-gradient(180deg, #0066CC 0%, #ffffff 100%);
+    padding: 1rem;
+}
+
+.bg-black {
+    background-color: #000;
+}
+
 .heading {
     display: flex; 
     justify-content: space-between;
 }
 
 .default-layout {
-    --bs-rounded-size: 0.75rem;
-    border-radius: var(--bs-rounded-size);
     background-color: #0066CC;
     padding: 1rem;
 }
@@ -52,6 +63,39 @@
     margin-top: 0.5rem;
     margin-bottom: 0.5rem;
   }
+
+
+/* FONT SIZES */
+
+.main-Font {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.Screen-Font {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.section-Font {
+    font-size: 1.25rem;
+    font-weight: normal;
+}
+
+.category-Font {
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.secondary-Font {
+    font-size: 0.875rem;
+    font-weight: normal;
+}
+
+.navigation-font {
+    font-size: 0.75rem;
+    font-weight: lighter;
+}
 
 
 
