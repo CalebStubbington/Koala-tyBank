@@ -23,38 +23,27 @@
             <h2>$200 over across al budgets with 5 days to go</h2>
             <p><u>View all budgets</u></p>
         </div>
-        <div>
-            <div style="display: flex; justify-content: space-between;">
-                <span> Eating out & takeaway</span>
-                <span><b>$50 left</b></span>
+        <div id="budgetWidget">
+            <div>
+                <div class="heading">
+                    <span> Eating out & takeaway</span>
+                    <span><b>$50 left</b></span>
+                </div>
+                <div class="budget-box">
+                    <div class="colour-box"></div>
+                </div>
+                <span class="tertiary-text">$100 limit</span>
             </div>
-            <div class="budget-box">
-                <div class="colour-box"></div>
-            </div>
-            <p class="tertiary-text">$100 limit</p>
         </div>
+        
         <hr>
-        <div>
-            <div style="display: flex; justify-content: space-between;">
-                <span> Shopping</span>
-                <span><b>$0 left</b></span>
-            </div>
-            <div class="budget-box">
-                <div class="colour-box"></div>
-            </div>
-            <p class="tertiary-text">$100 limit</p>
+        <br>
+        <div id="myDIV" class="header">
+        <h2>My To Do List</h2>
+        <input type="text" id="myInput" placeholder="Title...">
+        <button onclick="newElement()">Add</button>
         </div>
-        <hr>
-        <div>
-            <div style="display: flex; justify-content: space-between;">
-                <span> Groceries</span>
-                <span><b>$200 over</b></span>
-            </div>
-            <div class="budget-box">
-                <div class="colour-box"></div>
-            </div>
-            <p class="tertiary-text">$100 limit</p>
-        </div>
+        <button onclick="move()">Click Me</button>
     </div>
 </body>
 </html>

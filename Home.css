@@ -12,6 +12,11 @@
     color: #494949;
 }
 
+.heading {
+    display: flex; 
+    justify-content: space-between;
+}
+
 .default-layout {
     --bs-rounded-size: 0.75rem;
     border-radius: var(--bs-rounded-size);
@@ -37,7 +42,7 @@
 }
 
 .colour-box {
-    width: 50%;
+    width: 1%;
     height: 15px;
     background-color: #0066CC; /* Hex, RGB, or color name */
     border: 2px solid #000;  /* Optional border */
