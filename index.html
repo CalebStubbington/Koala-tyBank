@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cloudflare.com">
     <style>
     body {
       font-family: 'Plus Jakarta Sans', Helvetica, sans-serif;
@@ -17,27 +18,72 @@
     <title>Monthly Budgets</title>
 </head>
 <body>
-    <div class="container">
-        <div class="rounded-6 rounded-bottom-0 default-layout ">
-            <span class="section-Font">Dumb Access</span>
-            <div class="heading">
-                <div class="bg-black rounded-9 p-1 ps-4 pe-4">
-                    <span class="white-text">Transfer</span>
+    <div class="container mt-4">
+        <div>
+            <div>
+                <div>
+                    <button class="avatar-btn" type="button" aria-label="Profile">
+                        <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+                    </button>
+                    <div>
+
+                    </div>
                 </div>
                 <div>
-                    <span>$400.50</span>
-                    <span>Balance $400.50</span>
+                    <span class="welcome-font">Hi User</span>
+                </div>
+                <div class="">
+                    <button class="bg-blue-to-white-90 fit padding-font-back-1 rounded-3 outline-primary mt-4 bg-transparent secondary-font-75">Koala-tyBank Blu Plus</button>
                 </div>
             </div>
+            <hr>
         </div>
-        <div class="bg-blue-to-white heading">
-            <span class="section-Font">Koala-ty Savings</span>
-            <span><b>$245,230.33</b></span>
+    <div>
+        <div>
+            <div class="default-layout rounded-6 rounded-bottom-0 p-3">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <span class="section-font">Dumb Access</span>
+                <button type="button" aria-label="Account options"
+                        class="border-0 bg-transparent p-2 lh-1 flex-shrink-0"
+                        style="color: #000;">
+                <svg width="4" height="18" viewBox="0 0 4 18" fill="#000" aria-hidden="true"
+                    style="display: block; min-width: 4px;">
+                    <circle cx="2" cy="2" r="2"/>
+                    <circle cx="2" cy="9" r="2"/>
+                    <circle cx="2" cy="16" r="2"/>
+                </svg>
+                </button>
+            </div>
+            <div class="heading d-flex justify-content-between align-items-end">
+                <button class="btn btn-dark white-text bg-black rounded-9 ps-4 pe-4 mb-2 text-capitalize" type="button">Transfer</button>
+                <div class="d-flex flex-column text-end">
+                <span class="fs-5">$400.50</span>
+                <span class="small opacity-75">Balance $400.50</span>
+                </div>
+            </div>
+            </div>
+            <div class="bg-blue-to-white heading">
+                <span class="section-font">Koala-ty Savings</span>
+                <span><b>$245,230.33</b></span>
+            </div>
         </div>
 
         <div class="secondary-layout mt-6">
             <div>
-                <p class="secondary-text section-Font">Monthly Budgets</p>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="secondary-text section-font">Monthly Budgets</p>
+                    <button type="button" aria-label="Account options"
+                            class="border-0 bg-transparent p-2 lh-1 flex-shrink-0"
+                            style="color: #000;">
+                    <svg width="4" height="18" viewBox="0 0 4 18" fill="#000" aria-hidden="true"
+                        style="display: block; min-width: 4px;">
+                        <circle cx="2" cy="2" r="2"/>
+                        <circle cx="2" cy="9" r="2"/>
+                        <circle cx="2" cy="16" r="2"/>
+                    </svg>
+                    </button>
+                </div>
+                
                 <h2 id="summary"></h2>
                 <p><u>View all budgets</u></p>
             </div>
@@ -52,5 +98,8 @@
             </div>
         </div>
     </div> 
+    </div>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>
 </html>

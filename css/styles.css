@@ -21,6 +21,11 @@
     padding: 1rem;
 }
 
+.bg-blue-to-white-90 {
+    background: linear-gradient(90deg, #ffffff 0%, #0066CC 100%);
+}
+
+
 .bg-black {
     background-color: #000;
 }
@@ -28,6 +33,22 @@
 .heading {
     display: flex; 
     justify-content: space-between;
+}
+
+.fit {
+    width: fit-content;
+    height: fit-content;
+}
+
+.outline-primary {
+    outline-style: solid;
+    outline-width: 2px;
+    outline-color: #0066CC;
+}
+
+.padding-font-back-1 {
+    padding-left: 6px;
+    padding-right: 6px;
 }
 
 .default-layout {
@@ -67,28 +88,38 @@
 
 /* FONT SIZES */
 
-.main-Font {
+.main-font {
     font-size: 2rem;
     font-weight: bold;
 }
 
-.Screen-Font {
+.Screen-font {
     font-size: 1.5rem;
     font-weight: bold;
 }
 
-.section-Font {
+.welcome-font {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.section-font {
     font-size: 1.25rem;
     font-weight: normal;
 }
 
-.category-Font {
+.category-font {
     font-size: 1rem;
     font-weight: normal;
 }
 
-.secondary-Font {
+.secondary-font {
     font-size: 0.875rem;
+    font-weight: normal;
+}
+
+.secondary-font-75 {
+    font-size: 0.75rem;
     font-weight: normal;
 }
 
@@ -97,6 +128,32 @@
     font-weight: lighter;
 }
 
+/* SVG */
 
+.avatar-btn {
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: none;
+      border-radius: 50%;
+      background: #000;
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
 
+.avatar-btn ion-icon { font-size: 22px; }
 
+button { font: inherit; border: none; cursor: pointer; }
+    .menu { background: none; color: inherit; padding: 4px; display: flex; }
+    .transfer {
+      background: #000;
+      color: #fff;
+      font-size: 14px;
+      height: 28px;
+      padding: 0 14px;
+      border-radius: 14px;
+      margin-bottom: 8px;
+    }
